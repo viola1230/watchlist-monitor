@@ -1,0 +1,33 @@
+# ── Python ──
+__pycache__/
+*.py[oc]
+*.egg-info/
+build/
+dist/
+wheels/
+.venv/
+.python-version
+
+# ── Secrets ──
+.env
+.env.local
+*.env.local
+
+# ── Next.js ──
+frontend/.next/
+frontend/node_modules/
+frontend/.turbo/
+frontend/out/
+
+# ── Data (watchlist persisted locally, not committed) ──
+frontend/data/watchlist.json
+
+# ── Logs & caches ──
+*.log
+.DS_Store
+.cache/
+
+# ── IDE ──
+.idea/
+.vscode/
+*.swp
